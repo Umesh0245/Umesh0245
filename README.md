@@ -1,5 +1,33 @@
-# 💫 About Me:
-👨‍💻 About Me<br><br>🔭 I’m currently working on<br>JavaScript-based applications using React and Astro, along with backend development using Spring Boot and Node.js.<br><br>👯 I’m looking to collaborate on<br>Full-stack web applications, backend systems, and projects involving modern JavaScript frameworks or Java-based architectures.<br><br>🤝 I’m looking for help with<br>Designing scalable backend systems, improving application performance, and best practices for production-ready deployments.<br><br>🌱 I’m currently learning<br>Advanced backend development, cloud deployment on GCP, database optimization, and system design concepts.<br><br>💬 Ask me about<br>JavaScript, React, Astro, Spring Boot, Node.js, PostgreSQL, pgAdmin, and Google Cloud Platform (GCP).<br><br>⚡ Fun fact<br>I enjoy building clean, minimal UIs backed by well-structured and scalable backend systems.
+👨‍💻 About Me
+
+🔭 currently_working_on:
+  - JavaScript applications (React, Astro)
+  - Backend services (Spring Boot, Node.js)
+
+👯 open_to_collaborate_on:
+  - Full-stack web applications
+  - Backend systems & APIs
+  - Modern JS and Java-based architectures
+
+🤝 seeking_help_with:
+  - Scalable backend design
+  - Performance optimization
+  - Production-ready best practices
+
+🌱 currently_learning:
+  - Advanced backend engineering
+  - Cloud deployment on GCP
+  - Database optimization
+  - System design principles
+
+💬 ask_me_about:
+  - JavaScript, React, Astro
+  - Spring Boot, Node.js
+  - PostgreSQL, pgAdmin
+  - Google Cloud Platform (GCP)
+
+⚡ fun_fact:
+  - Clean UI + scalable backend = ❤️
 
 
 ## 🌐 Socials:
